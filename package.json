@@ -1,0 +1,25 @@
+{
+  "name": "com.iampopo.auto-pipeline-adapter",
+  "version": "1.0.0",
+  "displayName": "IAMPOPO Auto Pipeline Adapter (Built-in / URP / HDRP)",
+  "description": "Zero-dependency Unity Editor utility that automatically detects the active Render Pipeline (Built-in, URP, or HDRP) and remaps standard PBR materials, texture maps, lights, and cameras cleanly.",
+  "unity": "2022.3",
+  "keywords": [
+    "urp",
+    "hdrp",
+    "built-in",
+    "render-pipeline",
+    "materials",
+    "editor-tools",
+    "pbr"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "IAMPOPO Studio (NITIPHAT BOONLUE)",
+    "url": "https://www.fab.com/sellers/NITIPHAT%20BOONLUE"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IAMPHO/unity-auto-pipeline-adapter-free.git"
+  }
+}
